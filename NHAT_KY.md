@@ -2,8 +2,8 @@
 
 (Xem `../VI_DU_NHAT_KY.md` để biết mức chi tiết mong đợi.)
 
-- Họ tên: ...
-- Lớp: ...
+- Họ tên: Lâm Gia Huy
+- Lớp: K24-HCM-CNTT1
 - Chế độ đã dùng trong Antigravity (Fast hay Planning): Fast
 - Cài đặt hỏi trước đã bật: Terminal & File edits (Ask before running)
 - Ngày làm: 2026-12-21
